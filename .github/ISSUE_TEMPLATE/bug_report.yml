@@ -1,0 +1,50 @@
+name: Bug report
+description: Report something that is not working correctly
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve LankaBiz Tools. Do not include private customer or business data.
+  - type: dropdown
+    id: tool
+    attributes:
+      label: Affected tool
+      options:
+        - Invoice or quotation creator
+        - Profit calculator
+        - WhatsApp link generator
+        - General interface
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Open...
+2. Enter...
+3. Select..."
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      placeholder: "Example: Redmi Note 13, Chrome"
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed customer names, phone numbers, addresses, and other private data.
+          required: true
